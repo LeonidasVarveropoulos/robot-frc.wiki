@@ -1,1 +1,0 @@
-This will show you how to setup ROS on another co-processor for running on a physical robot!
