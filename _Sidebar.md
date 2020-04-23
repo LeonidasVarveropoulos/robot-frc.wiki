@@ -3,9 +3,7 @@
    * [Installation]()
    * [Running]()
    * [Other Options]()
-
 * [Learning ROS]()
-
 * [Tutorials]()
    * [Creating Autons]()
    * [Using Web App]()
@@ -15,7 +13,6 @@
    * [Creating New Nodes]()
    * [Using ROS Tools]()
    * [Using Other Packages]()
-
 * [Robot Setup]()
    * [Overview]()
    * [Sensors]()
