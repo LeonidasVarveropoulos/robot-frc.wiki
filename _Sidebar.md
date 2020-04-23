@@ -1,8 +1,11 @@
 ## Documentation
 * [Quick Start]()
    * [Installation]()
+   * [Running]()
    * [Other Options]()
+
 * [Learning ROS]()
+
 * [Tutorials]()
    * [Creating Autons]()
    * [Using Web App]()
@@ -10,6 +13,9 @@
    * [Simulation]()
    * [Using Vision]()
    * [Creating New Nodes]()
+   * [Using ROS Tools]()
+   * [Using Other Packages]()
+
 * [Robot Setup]()
    * [Overview]()
    * [Sensors]()
