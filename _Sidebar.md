@@ -1,5 +1,5 @@
 ## Documentation
-* [Home]()
+* [Home](https://github.com/LeonidasVarveropoulos/robot-frc/wiki)
 * [Quick Start]()
    * [Installation]()
    * [Running]()
