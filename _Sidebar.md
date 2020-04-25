@@ -2,7 +2,7 @@
 * [Home](https://github.com/LeonidasVarveropoulos/robot-frc/wiki)
 * [Quick Start](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start)
    * [Virtual Box](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Virtual-Box)
-   * [Duel Boot](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Other-Options)
+   * [Duel Boot](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Duel-Boot)
    * [Running](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Running)
 * [Learning ROS](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Learning-ROS)
 * [Tutorials](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Tutorials)
