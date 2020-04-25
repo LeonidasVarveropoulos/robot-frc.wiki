@@ -1,9 +1,9 @@
 ## Documentation
 * [Home](https://github.com/LeonidasVarveropoulos/robot-frc/wiki)
 * [Quick Start](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start)
-   * [Installation](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Installation)
+   * [Virtual Box](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Installation)
+   * [Duel Boot](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Other-Options)
    * [Running](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Running)
-   * [Other Options](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Other-Options)
 * [Learning ROS](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Learning-ROS)
 * [Tutorials](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Tutorials)
    * [Creating Autons](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Tutorials:-Creating-Autons)
