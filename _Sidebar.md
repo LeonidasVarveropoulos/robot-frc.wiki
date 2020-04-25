@@ -1,8 +1,8 @@
 ## Documentation
 * [Home](https://github.com/LeonidasVarveropoulos/robot-frc/wiki)
 * [Quick Start](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start)
-   * [Virtual Box](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Virtual-Box)
    * [Dual Boot](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Dual-Boot)
+   * [Virtual Machine](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Virtual-Machine)
    * [Running](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Running)
 * [Learning ROS](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Learning-ROS)
 * [Tutorials](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Tutorials)
