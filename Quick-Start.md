@@ -21,5 +21,5 @@ A Virtual Machine allows you to easily test ROS for free, on Ubuntu, while still
 # Whats Next
 
 * Learn more about how ROS works with these [instructions]().
-* Learn how this system's code is structured with this [explanation]().
+* Learn how this robot's code is structured with this [explanation]().
 * Learn how to create your own Autonomous and other functionalities with these [tutorials]().
