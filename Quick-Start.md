@@ -16,4 +16,10 @@ RoboMaker is another great solution to the problem of everyone having different 
 
 ## Virtual Machine
 
-A Virtual Machine allows you to easily test ROS for free, on Ubuntu, while still running your original OS. This has many advantages and is great for quickly testing out the repository, but Ubuntu runs very slowly and at a low quality. Here are [instructions](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Virtual-Machine) to setup a virtual machine using Virtual Box. If you plan on experimenting with this to a greater scale other than running a demo, it will probably be best to try out other options such as dual booting your computer or developing on the web. 
+A Virtual Machine allows you to easily test ROS for free, on Ubuntu, while still running your original OS. This has many advantages and is great for quickly testing out the repository, but Ubuntu runs very slowly and at a low quality. Here are [instructions](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:-Virtual-Machine) to setup a virtual machine using Virtual Box. If you plan on experimenting with this to a greater scale other than running a demo, it will probably be best to try out other options such as dual booting your computer or developing on the web.
+
+# Whats Next
+
+* Learn more about how ROS works with these [instructions]().
+* Learn how this system's code is structured with this [explanation]().
+* Learn how to create your own Autonomous and other functionalities with these [tutorials]().
