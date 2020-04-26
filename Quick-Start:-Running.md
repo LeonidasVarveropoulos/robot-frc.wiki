@@ -72,8 +72,8 @@ Once loaded in you will see an option to publish to these two topics simply by c
 
 To stop and reset the auton state machine set the `auto/state` to false. On a non simulated robot this would be changed by disabling the bot.
 
-## Whats Next
+# Whats Next
 
-Check out the [tutorial]() for creating an auton to learn how easy it is to make a new script.
-
-If you find that the virtual machine is too slow for your needs or you would rather have Ubuntu as a main OS, then follow the [Other Options]() tutorial.
+* Learn more about how ROS works with these [instructions]().
+* Learn how this robot's code is structured with this [explanation]().
+* Learn how to create your own Autonomous and other functionalities with these [tutorials]().
