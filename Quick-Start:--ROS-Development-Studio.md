@@ -23,7 +23,7 @@ There are many tools within the environment that you can open and use.
 
 You can start the ROS tools like rviz with `rviz` and rqt with `rqt` in the command line. These will be available to view in the graphical tool.
 
-## Running You
+## Running
 To run a simple demo follow the [instruction](https://github.com/LeonidasVarveropoulos/robot-frc) listed under "Running".
 
 ## Whats Next
