@@ -1,4 +1,4 @@
-You can run a demo of the system working for yourself by following these [instructions](). However before using the repository, a platform is needed to install ROS. Usually this is done with the supported Ubuntu OS (Ubuntu 16) but there are other alternatives to this.
+You can run a demo of the system working for yourself by following these [instructions](https://github.com/LeonidasVarveropoulos/robot-frc) under "Getting Started". However before using the repository, a platform is needed to install ROS. Usually this is done with the supported Ubuntu OS (Ubuntu 16) but there are other alternatives to this.
 
 There are a lot of different options for installing Ubuntu with ROS. I'll try to outline the reasons for each option below. 
 
