@@ -2,9 +2,7 @@
 
 This will show you how to clone the repository and sub repositories onto your computer and start a simple demo of an autonomous. 
 
-This was made to run on Ubuntu 16 with ROS Kinetic already installed, for instructions on how to get this set up go to the repo's [wiki](https://github.com/LeonidasVarveropoulos/robot-frc/wiki).
-
-Also make sure to install this ROS package that the repo depends on.
+Make sure to install this ROS package that the repo depends on.
 
 `sudo apt-get install ros-kinetic-robot-pose-ekf`
 
@@ -16,7 +14,7 @@ In order to run a simple simulation of the robot code first clone this workspace
 
 There are two subrepositories within this main one, `diff_drive` and `realsense-ros`. In order to use this you must first initialize them and then update. For more information on how to use [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules). 
 
-**NOTE: If you do not plan to use or physically don't have the realsense cameras do not initialize the sub-repo beacuase there are other things you need to install first.**
+**NOTE: If you do not plan to use or physically don't have the realsense cameras do not initialize the sub-repo beacuase there are other things you need to install first. Instead just remove the directory**
 
 #### diff_drive
 
@@ -30,7 +28,7 @@ git submodule update
 
 #### realsense-ros
 
-First, **only if you have the physical cameras** install the nessesary dependancies by following the instructions on the repo's [wiki](https://github.com/LeonidasVarveropoulos/robot-frc/wiki). Afterwards change directory to the sub-repo then init and update instead of cloning the repo into the directory as the normal instruction specify .
+First, **only if you have the physical cameras** install the nessesary dependancies by following the instructions on the realsense [repository](https://github.com/IntelRealSense/realsense-ros). Afterwards change directory to the sub-repo then init and update instead of cloning the repo into the directory as the normal instruction specify .
 
 ```
 cd robot-frc/src/realsense-ros
