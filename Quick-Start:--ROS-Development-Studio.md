@@ -13,7 +13,7 @@ There are two options for using a ROSject.
 ## Development Studio Use
 There are many tools within the environment that you can open and use.
 
-<img src="https://user-images.githubusercontent.com/55664403/80856777-7b0d7180-8c12-11ea-90e7-b479f56ad58e.png" width=280 align=left>
+<img src="https://user-images.githubusercontent.com/55664403/80856777-7b0d7180-8c12-11ea-90e7-b479f56ad58e.png" width=240 align=left>
 
 ### Useful Tools
 * You can open multiple shells to run commands, switching between the open tabs on the left side browser.
