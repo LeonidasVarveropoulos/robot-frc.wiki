@@ -13,13 +13,12 @@ There are two options for using a ROSject.
 ## Development Studio Use
 There are many tools within the environment that you can open and use.
 
-<img src="https://user-images.githubusercontent.com/55664403/80856777-7b0d7180-8c12-11ea-90e7-b479f56ad58e.png" width=260 align=left>
+<img src="https://user-images.githubusercontent.com/55664403/80856777-7b0d7180-8c12-11ea-90e7-b479f56ad58e.png" width=230 align=left>
 
 ### Useful Tools
 * You can open multiple shells to run commands, switching between the open tabs on the left side browser.
 * The IDE is a quick editor available
 * The graphical interface can be used to run anything from ROS tools like rviz and rqt to a web browser, which could be useful if you plan on using the path editor web app. You can open this tool in a new tab with the button below.
-<img src="https://user-images.githubusercontent.com/55664403/80857121-17387800-8c15-11ea-8a99-bc1ca8b1389a.png" width=75 align=left>
 
 You can start the ROS tools like rviz with `rviz` and rqt with `rqt` in the command line. These will be available to view in the graphical tool.
 
