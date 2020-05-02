@@ -4,7 +4,7 @@ There are a lot of different options for installing Ubuntu with ROS. I'll try to
 
 ## ROS Development Studio
 
-ROS Development Studio is a great solution to the problem of everyone having different hardware and instead provides a way to develop with ROS on the web with no installation required. It also allows easy sharing of environments and is basically free with 8 hours of no charge use per day. This is great for testing the repository and learning about ROS and could be used across the team for teaching. While it is a bit slower than dual booting, in my opinion it is the next best option for teams because it gets rid of all the installation and can be set up in less than 5 minutes. You can start by creating an account and following these [instructions]().
+ROS Development Studio is a great solution to the problem of everyone having different hardware and instead provides a way to develop with ROS on the web with no installation required. It also allows easy sharing of environments and is basically free with 8 hours of no charge use per day. This is great for testing the repository and learning about ROS and could be used across the team for teaching. While it is a bit slower than dual booting, in my opinion it is the next best option for teams because it gets rid of all the installation and can be set up in less than 5 minutes. You can start by creating an account and following these [instructions](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start:--ROS-Development-Studio).
 
 ## Dual Boot
 
