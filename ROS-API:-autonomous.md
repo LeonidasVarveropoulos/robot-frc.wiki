@@ -1,5 +1,5 @@
 ## 2. autonomous
-This is a ros node that runs the python auton scripts created as a statemachine during autonomous.
+This is a ROS node that runs the python auton scripts created as a statemachine during autonomous.
 
 ### Published Topics
 
