@@ -1,1 +1,1 @@
-This will show you example code on how to create autons!
+Coming soon!
