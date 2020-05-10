@@ -1,1 +1,0 @@
-This shows how to setup autonomous for your robot!
