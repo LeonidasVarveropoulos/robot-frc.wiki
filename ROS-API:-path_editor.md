@@ -1,5 +1,5 @@
 ## 3. path_editor
-This is a ROS node that runs a web app for creating autonomous paths. All data is stored within a file called data.txt in the package.
+This is a ROS node that runs a web app with Flask for creating autonomous paths. All data is stored within a file called data.txt in the package.
 
 ### Published Topics
 
