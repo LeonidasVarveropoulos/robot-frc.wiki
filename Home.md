@@ -1,3 +1,9 @@
+# [Quick Start](https://github.com/LeonidasVarveropoulos/robot-frc/wiki/Quick-Start)
+
+You can run a demo of the system working for yourself by following these instructions under "Getting Started". However before using the repository, a platform is needed to install ROS. This is usually done with Ubuntu 16 for ROS Kinetic. 
+There are a lot of different options for installing Ubuntu with ROS. I'll try to outline the reasons for each option.
+
+# Tutorials
 Coming soon!
 
 # ROS API
