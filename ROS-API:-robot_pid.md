@@ -1,4 +1,4 @@
-## 2. robot_pid
+## 5. robot_pid
 This is a ROS node that allows for the quick creation of simple PIDs to be used throughout the robot.
 
 ### Published Topics
