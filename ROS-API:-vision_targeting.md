@@ -1,4 +1,4 @@
-This is temporary short instructions
+This is temporary short instructions (goal is to provide a UI dashboard for tuning values and uploading them into the robot. As well as the auton scripts)
 
 1. Install a tool on your computer for editing and creating a config file for your specific camera
 
